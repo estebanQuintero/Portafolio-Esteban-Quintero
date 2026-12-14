@@ -32,10 +32,12 @@ const Experience: React.FC = () => {
                       <Calendar className="w-4 h-4" />
                       <span>{exp.period}</span>
                     </div>
-                    <div className="flex items-center space-x-1 mt-1">
-                      <MapPin className="w-4 h-4" />
-                      <span>{exp.location}</span>
-                    </div>
+                    {exp.location && (
+                      <div className="flex items-center space-x-1 mt-1">
+                        <MapPin className="w-4 h-4" />
+                        <span>{exp.location}</span>
+                      </div>
+                    )}
                   </div>
                 </div>
                 

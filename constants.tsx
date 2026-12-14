@@ -84,6 +84,29 @@ export const WORKFLOW_STEPS = [
 
 export const EXPERIENCES: Experience[] = [
   {
+    company: "Gennius XYZ",
+    role: "Automatizador Senior",
+    period: "Julio 2026 – Diciembre 2026",
+    highlights: [
+      "Liderazgo en la creación y estructuración integral del área de automatización desde cero, partiendo del entendimiento del negocio, las aplicaciones y el análisis de regresiones recurrentes.",
+      "Estimación técnica y planificación de proyectos de automatización funcional E2E en plataformas Web y Android, así como pruebas de frontend con Playwright.",
+      "Desarrollo de scripts en Python para optimizar procesos manuales repetitivos y de alto volumen, automatizando la verificación de más de 500 enlaces de comercios en diversos portales web para detectar enlaces rotos."
+    ]
+  },
+  {
+    company: "Siigo",
+    role: "Quality Assurance Engineer SSr",
+    location: "Bogotá, Colombia",
+    period: "Marzo 2026 – Diciembre 2026",
+    highlights: [
+      "Mantenimiento evolutivo y correctivo de los flujos automatizados en múltiples proyectos mediante revisión continua, ajustes y refactorización de código.",
+      "Monitoreo constante de pipelines de CI/CD, analizando ejecuciones y aplicando mejoras de estabilidad para incrementar sostenidamente el porcentaje de pruebas exitosas (Passed).",
+      "Automatización de nuevos flujos End-to-End (E2E), integrando validaciones funcionales con el consumo de microservicios.",
+      "Desarrollo de pruebas de concepto (PoC) con nuevas tecnologías y metodologías enfocadas en optimizar el rendimiento y la eficiencia de los escenarios de prueba.",
+      "Revisión y remediación de vulnerabilidades de seguridad en los proyectos, actualizando dependencias y librerías a versiones estables y más seguras."
+    ]
+  },
+  {
     company: "Quipux S.A.S",
     role: "Automatizador de pruebas",
     location: "Medellín, Colombia",
@@ -159,7 +182,7 @@ export const EDUCATION: Education[] = [
 export const TECHNICAL_SKILLS: SkillCategory[] = [
   {
     title: "Lenguajes & Frameworks",
-    skills: ["Java", "Screenplay", "Serenity BDD", "Selenium", "Appium", "Cucumber", "Gherkin"]
+    skills: ["Java", "Python", "Playwright", "Screenplay", "Serenity BDD", "Selenium", "Appium", "Cucumber", "Gherkin"]
   },
   {
     title: "DevOps & CI/CD",
