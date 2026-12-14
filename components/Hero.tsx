@@ -24,7 +24,7 @@ const Hero: React.FC = () => {
             </h1>
             
             <p className="text-lg text-slate-600 mb-10 max-w-xl leading-relaxed">
-              Soy <span className="font-semibold text-slate-900">Esteban Quintero Zuluaga</span>, Ingeniero de QA Automation con +5 años de experiencia liderando estrategias técnicas y arquitecturas sostenibles en frameworks como Serenity BDD y Screenplay.
+              Soy <span className="font-semibold text-slate-900">Esteban Quintero Zuluaga</span>, Ingeniero de QA Automation con +6 años de experiencia liderando estrategias técnicas y arquitecturas sostenibles en frameworks como Serenity BDD y Screenplay.
             </p>
 
             <div className="flex flex-wrap items-center gap-y-3 gap-x-6 text-slate-400">
@@ -60,7 +60,7 @@ const Hero: React.FC = () => {
                     <br/>
                     <p className="pl-4"><span className="text-purple-400">@Test</span></p>
                     <p className="pl-4"><span className="text-blue-400">public void</span> should_optimize_delivery_cycles() {'{'}</p>
-                    <p className="pl-8 text-slate-500">// 5 years of automation experience</p>
+                    <p className="pl-8 text-slate-500">// 6 years of automation experience</p>
                     <p className="pl-8 text-slate-500">// 40+ projects automated</p>
                     <p className="pl-8">esteban.should(</p>
                     <p className="pl-12">seeThat(ReducedRegressionTime.isTrue()),</p>
